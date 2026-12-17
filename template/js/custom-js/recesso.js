@@ -11,7 +11,7 @@ const RECESSO = {
   // nome do cupom criado pelo lojista; vazio = botão e formulário escondidos
   cupom: 'FERIAS',
   cupomDescricao: '15% de desconto',
-  cupomRegras: 'Válido de 01/01 a 31/01/2027, 1 uso por CPF.',
+  cupomRegras: 'Válido de 21/12/2026 a 31/01/2027, 1 uso por CPF.',
   // URL do Apps Script (/exec) que grava os contatos na planilha; vazio = não envia
   planilhaUrl: '',
   paginaFormulario: '/pages/recesso'
